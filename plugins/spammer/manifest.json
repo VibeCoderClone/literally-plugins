@@ -1,0 +1,19 @@
+{
+	"format": 1,
+	"id": "literally.plugins.spammer",
+	"name": "spammer",
+	"description": "L spammer",
+	"author": "mabe <1119963816998994030> (https://discord.com \"Website\")",
+	"version": "1.0.0",
+	"dependencies": {
+		"revenge.api": {
+			"version": ">=1.2.1 <2"
+		},
+		"discord": {
+			"version": "*"
+		}
+	},
+	"dist": {
+		"script": "index.js"
+	}
+}
