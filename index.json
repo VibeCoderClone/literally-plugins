@@ -2,5 +2,133 @@
   "format": 1,
   "name": "My Plugin Repository",
   "description": "Example plugin repository from the Revenge plugin template.",
-  "plugins": {}
+  "plugins": {
+    "com.example.emojis": {
+      "name": "Example Emojis",
+      "description": "Example emoji packs for Revenge.",
+      "author": "Your Name",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://vibecoderclone.github.io/literally-plugins/pool/com.example.emojis@1.0.0.zip",
+          "sha256": "08463c03d60a06a0a5a94f43de3f040deab3a9c4f4cf1ad53243a1529731fa28",
+          "size": 7335,
+          "dependencies": {
+            "revenge.api": {
+              "version": ">=1.2.1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "revenge.api.themes": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.example.fonts": {
+      "name": "Example Fonts",
+      "description": "Example font packs for Revenge.",
+      "author": "Your Name",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://vibecoderclone.github.io/literally-plugins/pool/com.example.fonts@1.0.0.zip",
+          "sha256": "7e9a3e058d1040229cae55d10599570187f4160aa68006ded9927ed443ccc59f",
+          "size": 2424638,
+          "dependencies": {
+            "revenge.api": {
+              "version": ">=1.2.1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "revenge.api.themes": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.example.icons": {
+      "name": "Example Icons",
+      "description": "Example icon packs for Revenge.",
+      "author": "Your Name",
+      "channels": {
+        "latest": "1.1.0"
+      },
+      "versions": {
+        "1.1.0": {
+          "url": "https://vibecoderclone.github.io/literally-plugins/pool/com.example.icons@1.1.0.zip",
+          "sha256": "57a21a7df87c28d6cd6f4082c3d5969d3081c49f37871fe07bbbe743df58dd35",
+          "size": 6811,
+          "dependencies": {
+            "revenge.api": {
+              "version": ">=1.2.1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "revenge.api.themes": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "com.example.themes": {
+      "name": "Example Themes",
+      "description": "Example themes for Revenge.",
+      "author": "Your Name",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://vibecoderclone.github.io/literally-plugins/pool/com.example.themes@1.0.0.zip",
+          "sha256": "fff828ff7a926f27042669d8a3ff33a2a3909dbbe30ff77bffd9650c7ff4ef0f",
+          "size": 91237,
+          "dependencies": {
+            "revenge.api": {
+              "version": ">=1.2.1 <2"
+            },
+            "discord": {
+              "version": "*"
+            },
+            "revenge.api.themes": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    },
+    "literally.plugins.spammer": {
+      "name": "spammer",
+      "description": "L spammer",
+      "author": "mabe <1119963816998994030> (https://discord.com \"Website\")",
+      "channels": {
+        "latest": "1.0.0"
+      },
+      "versions": {
+        "1.0.0": {
+          "url": "https://vibecoderclone.github.io/literally-plugins/pool/literally.plugins.spammer@1.0.0.zip",
+          "sha256": "f0cd6ac336f4737afc54f432faf2698f8b61c009416eb7743702dd1daa10388c",
+          "size": 1521,
+          "dependencies": {
+            "revenge.api": {
+              "version": ">=1.2.1 <2"
+            },
+            "discord": {
+              "version": "*"
+            }
+          }
+        }
+      }
+    }
+  }
 }
